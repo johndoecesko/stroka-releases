@@ -57,6 +57,16 @@ This public repository hosts official **STROKA** desktop installers, release not
 
 ---
 
+## Support the project
+
+If **STROKA** saves you time every day, you can support ongoing development, Windows code-signing certificates, and local AI model testing:
+
+- **Boosty** *(RU / International)* — link coming soon
+- **CloudTips** *(RUB donations)* — link coming soon
+- **GitHub Sponsors** — link coming soon
+
+---
+
 ## Investors & Contact
 
 STROKA's core source code and active development live in a private repository to protect intellectual property while keeping verified binary releases publicly accessible for evaluation.
