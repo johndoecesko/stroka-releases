@@ -61,9 +61,9 @@ This public repository hosts official **STROKA** desktop installers, release not
 
 If **STROKA** saves you time every day, you can support ongoing development, Windows code-signing certificates, and local AI model testing:
 
-- **Boosty** *(RU / International)* — link coming soon
-- **CloudTips** *(RUB donations)* — link coming soon
-- **GitHub Sponsors** — link coming soon
+- **Boosty (One-time donation):** https://boosty.to/johndoe.cesko/donate
+- **Boosty (Subscriptions & tiers):** https://boosty.to/johndoe.cesko
+- **CloudTips / GitHub Sponsors** — coming soon
 
 ---
 
