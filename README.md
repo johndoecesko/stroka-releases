@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stroka-logo-light.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stroka-logo-dark.svg" />
-    <img alt="STROKA" src="./assets/stroka-logo-dark.svg" width="240" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stroka-logo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stroka-logo-light.svg" />
+    <img alt="STROKA" src="./assets/stroka-logo-light.svg" width="240" />
   </picture>
 </p>
 
