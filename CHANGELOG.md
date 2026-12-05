@@ -2,6 +2,18 @@
 
 All notable releases of **STROKA** are documented here.
 
+## [0.7.0] - 2026-12-05
+
+### Added & Security
+
+- **At-Rest Database Encryption (`AES-256-GCM`):** Encrypt locally cached email bodies in SQLite using a 256-bit DEK protected by your `Argon2id` main password or OS Keychain, with live in-place migration under **Settings → Privacy & Security**.
+- **Built-In OpenPGP End-to-End Encryption & Signing:** Pure-Rust `Ed25519/Curve25519` keyring (`Settings → Privacy & Security`) with OS keychain private key storage, **Encrypt** / **Sign** controls in Compose & Reply, and inline **Decrypt / Verify** banner in Reading Pane.
+- **Two-Way CalDAV & CardDAV Sync:** Bidirectional calendar and contacts synchronization for Nextcloud, Yandex, Mail.ru, Apple iCloud, Fastmail, and custom DAV servers.
+- **Deterministic Mail Rules Engine (0 ms, no AI):** Multi-condition inbox sorting, tagging, read/star, and deletion rules with live dry-run preview and on-demand execution.
+- **Saved Searches (Virtual Folders):** Pin any search query to the sidebar with live unread and total counts.
+- **Empty Spam & Empty Trash everywhere:** Clear entire Spam and Trash folders across IMAP, Outlook, and Gmail accounts with safety confirmation.
+- **Palettes & UI Polish:** Refined **STROKA Steel Blue** and **STROKA Deep Teal** palettes across Porcelain Light and Obsidian Dark modes, full 5-language localization (`EN`, `RU`, `DE`, `ES`, `FR`).
+
 ## [0.6.21] - 2026-12-05
 
 ### Added & Changed
