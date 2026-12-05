@@ -57,6 +57,16 @@ This public repository hosts official **STROKA** desktop installers, release not
 
 ---
 
+## Roadmap (v0.7)
+
+Built as the modern, local-first successor to traditional desktop clients (Outlook, Thunderbird, The Bat!), the next STROKA milestones focus on zero-latency automation, open standards, and enterprise data security:
+
+1. **Deterministic Mail Rules Engine (0 ms sorting):** Multi-condition rules (`From`, `Domain`, `Subject`, `Has attachment`) for instant automatic folder routing, tagging, read state, and attachment extraction without LLM latency.
+2. **Two-Way CalDAV & CardDAV Sync:** Native bidirectional calendar and contacts integration with Nextcloud, Yandex, Mail.ru, and self-hosted corporate servers — zero Google or Microsoft lock-in.
+3. **At-Rest Database Encryption & OpenPGP:** Encrypted local mail storage integrated with STROKA app lock alongside end-to-end encrypted email support.
+
+---
+
 ## Support the project
 
 If **STROKA** saves you time every day, you can support ongoing development, Windows code-signing certificates, and local AI model testing:
